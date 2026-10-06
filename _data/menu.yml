@@ -4,14 +4,12 @@
 entries:
   - title: info
     entries:
-      - title: 这里是线性小猫的博客`v3.0`,数字永生计划的一部分
-      - title: 本站仓库
-        url: https://github.com/qzh1880/qzh1880.github.io
+      - title: 这里是线性小猫的博客`v3.0`,数字永生计划的一部分：<a href='https://github.com/qzh1880/qzh1880.github.io'>本站仓库</a>
       - title: "博客用于发布千字以上文章，短文字将一律发布在<a href='https://c7.io/@cat'>Fediverse</a> 上"
 
   - title: all posts
     post_list:
-      limit: 5
+      limit: 3
       show_more: true
       show_more_text: See archive...
       show_more_url: archive
@@ -26,10 +24,16 @@ entries:
   - title: rss
     url: feed.xml
   
-  - title: another list
+  - title: shelf
     entries:
       - title: Excerpts
-        url: excerpts
+        url: excerpts  
+      - title: Films
+        url: films
+      - title: Books
+        url: books      
+  - title: another list
+    entries:
       - title: Show tags
         url: tags
       - title: About
