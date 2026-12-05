@@ -6,6 +6,7 @@ entries:
     entries:
       - title: 这里是线性小猫的博客`v3.0`,数字永生计划的一部分：<a href='https://github.com/qzh1880/qzh1880.github.io'>本站仓库</a>
       - title: "博客用于发布千字以上文章，短文字将一律发布在<a href='https://c7.io/@cat'>Fediverse</a> 上"
+      - title: "有些长文字会只发表在<a href='https://catrix.net/'>CATRIX杂志</a> 上"
 
   - title: all posts
     post_list:
